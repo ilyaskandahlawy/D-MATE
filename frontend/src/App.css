@@ -1,0 +1,432 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background: #0b1220;
+  color: #e8edf6;
+}
+
+button, input {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+.app {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 245px;
+  background: #101a2b;
+  border-right: 1px solid #243248;
+  padding: 26px 16px;
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 42px;
+}
+
+.brand-icon {
+  background: #2563eb;
+  border-radius: 12px;
+  width: 43px;
+  height: 43px;
+  display: grid;
+  place-items: center;
+  font-size: 25px;
+  font-weight: 800;
+}
+
+.brand h2 {
+  font-size: 17px;
+  margin: 0 0 5px;
+}
+
+.brand span, .workspace {
+  font-size: 9px;
+  color: #8192aa;
+  letter-spacing: 1px;
+}
+
+.workspace {
+  margin: 0 0 14px 10px;
+}
+
+nav {
+  display: grid;
+  gap: 7px;
+}
+
+.nav-item {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  border: 0;
+  border-radius: 9px;
+  background: transparent;
+  color: #9aaac0;
+  padding: 13px;
+  text-align: left;
+  font-size: 13px;
+}
+
+.nav-item span {
+  font-size: 18px;
+  width: 22px;
+}
+
+.nav-item.selected {
+  background: #1d3760;
+  color: white;
+  border: 1px solid #315b91;
+}
+
+.sidebar-bottom {
+  margin-top: auto;
+  border-top: 1px solid #26354a;
+  padding-top: 20px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  font-size: 11px;
+}
+
+.sidebar-bottom small {
+  display: block;
+  color: #8291a8;
+  margin-top: 5px;
+}
+
+.online-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #22c55e;
+}
+
+.main {
+  flex: 1;
+  min-width: 0;
+}
+
+.topbar {
+  height: 72px;
+  padding: 0 35px;
+  border-bottom: 1px solid #243248;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+}
+
+.breadcrumb {
+  display: block;
+  color: #8192aa;
+  font-size: 11px;
+  margin-bottom: 5px;
+}
+
+.profile {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.status {
+  color: #4ade80;
+  font-size: 11px;
+}
+
+.avatar {
+  width: 34px;
+  height: 34px;
+  background: #263e61;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+}
+
+.content {
+  max-width: 1100px;
+  padding: 48px 38px;
+  margin: auto;
+}
+
+.eyebrow {
+  color: #60a5fa;
+  letter-spacing: 2px;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.welcome h1 {
+  font-size: clamp(25px, 4vw, 36px);
+  margin: 15px 0 10px;
+}
+
+.welcome h1 span {
+  color: #60a5fa;
+}
+
+.welcome p, .section-heading p {
+  color: #91a0b5;
+  font-size: 13px;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin: 35px 0 42px;
+}
+
+.stat-card {
+  background: #131f32;
+  border: 1px solid #293a53;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.stat-card span {
+  font-size: 10px;
+  color: #91a0b5;
+  letter-spacing: 1px;
+}
+
+.stat-card strong {
+  display: block;
+  font-size: 25px;
+  margin: 12px 0 7px;
+  color: #60a5fa;
+}
+
+.stat-card small {
+  color: #8392a8;
+  font-size: 10px;
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.section-heading h2 {
+  font-size: 19px;
+  margin: 0;
+}
+
+.ai-badge {
+  background: #1c3150;
+  color: #60a5fa;
+  padding: 8px 12px;
+  border-radius: 20px;
+  font-size: 9px;
+}
+
+.chat-panel {
+  background: #131f32;
+  border: 1px solid #293a53;
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.chat-header {
+  padding: 17px 20px;
+  border-bottom: 1px solid #293a53;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.ai-avatar {
+  background: #244a80;
+  width: 37px;
+  height: 37px;
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+  color: #93c5fd;
+}
+
+.chat-header strong {
+  font-size: 12px;
+}
+
+.chat-header small {
+  display: block;
+  color: #8798ae;
+  font-size: 10px;
+  margin-top: 5px;
+}
+
+.chat-header .online-dot {
+  margin-left: auto;
+}
+
+.chat-body {
+  min-height: 265px;
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.welcome-message {
+  text-align: center;
+  max-width: 490px;
+  margin: auto;
+}
+
+.big-star {
+  color: #60a5fa;
+  font-size: 34px;
+}
+
+.welcome-message h3 {
+  font-size: 17px;
+}
+
+.welcome-message p {
+  font-size: 12px;
+  color: #91a0b5;
+  line-height: 1.8;
+}
+
+.suggestions {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 22px;
+}
+
+.suggestions button {
+  background: #1c2d45;
+  border: 1px solid #365071;
+  color: #b9d5fa;
+  padding: 10px;
+  border-radius: 8px;
+  font-size: 10px;
+}
+
+.user-message {
+  background: #244a80;
+  padding: 12px 16px;
+  border-radius: 12px;
+  align-self: flex-end;
+  max-width: 80%;
+  font-size: 13px;
+}
+
+.chat-input {
+  margin: 0 18px;
+  border: 1px solid #40516a;
+  border-radius: 10px;
+  display: flex;
+  padding: 6px;
+}
+
+.chat-input input {
+  flex: 1;
+  min-width: 0;
+  background: transparent;
+  color: white;
+  border: none;
+  outline: none;
+  padding: 10px;
+  font-size: 12px;
+}
+
+.chat-input button {
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+  width: 39px;
+  font-size: 20px;
+}
+
+.disclaimer {
+  display: block;
+  text-align: center;
+  padding: 13px;
+  color: #71839b;
+  font-size: 9px;
+}
+
+footer {
+  color: #71839b;
+  font-size: 10px;
+  text-align: center;
+  margin-top: 35px;
+}
+
+@media (max-width: 700px) {
+  .sidebar {
+    width: 65px;
+    padding: 18px 8px;
+  }
+
+  .brand {
+    justify-content: center;
+  }
+
+  .brand > div:last-child,
+  .workspace,
+  .nav-item:not(.selected),
+  .sidebar-bottom div:last-child {
+    display: none;
+  }
+
+  .nav-item {
+    justify-content: center;
+    padding: 12px 5px;
+    font-size: 0;
+  }
+
+  .nav-item span {
+    font-size: 19px;
+  }
+
+  .topbar {
+    padding: 0 15px;
+  }
+
+  .content {
+    padding: 30px 15px;
+  }
+
+  .stats {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .stat-card {
+    padding: 14px;
+  }
+
+  .suggestions {
+    flex-direction: column;
+  }
+
+  .section-heading {
+    gap: 8px;
+  }
+}
